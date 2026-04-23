@@ -1,0 +1,6 @@
+*.db 
+__pycache__/ 
+*.pyc 
+.streamlit/ 
+temp_upload.csv 
+batch_results.csv 
